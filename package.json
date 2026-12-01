@@ -1,0 +1,15 @@
+{
+  "name": "cfo-inteligente",
+  "private": true,
+  "packageManager": "pnpm@10.34.9",
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "scripts": {
+    "dev:api": "pnpm --filter @cfo-inteligente/api start:dev",
+    "build:api": "pnpm --filter @cfo-inteligente/api build",
+    "test:api": "pnpm --filter @cfo-inteligente/api test"
+  }
+}
+
+

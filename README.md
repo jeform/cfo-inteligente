@@ -1,1 +1,33 @@
-# cfo-inteligente
+# CFO Inteligente
+
+## Requisitos
+
+- Node.js 24.x (versão indicada em `.nvmrc`)
+- pnpm 10.34.9 (fixado em `package.json`)
+
+Ative o pnpm pelo Corepack, incluído no Node.js:
+
+```sh
+corepack enable pnpm
+```
+
+## API
+
+A API está em `apps/api` e usa NestJS.
+
+Na raiz do monorepo:
+
+```sh
+pnpm install
+pnpm dev:api
+```
+
+A API inicia em `http://localhost:3000`.
+
+Comandos adicionais:
+
+```sh
+pnpm build:api
+pnpm test:api
+pnpm --filter @cfo-inteligente/api test:e2e
+```
