@@ -59,6 +59,11 @@ pnpm start:worker
 Os tipos compartilhados entre os aplicativos ficam em `packages/shared-types` e são
 exportados pelo pacote `@cfo-inteligente/shared-types`.
 
+## Validação compartilhada
+
+O pacote `@cfo-inteligente/validation` fica em `packages/validation`. Ele está
+inicializado sem biblioteca ou schemas, aguardando a definição dos contratos.
+
 Comandos adicionais:
 
 ```sh

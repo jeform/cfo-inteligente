@@ -1,0 +1,7 @@
+{
+  "name": "@cfo-inteligente/validation",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Shared validation schemas for CFO Inteligente",
+  "type": "module"
+}

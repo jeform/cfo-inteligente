@@ -138,6 +138,8 @@ importers:
 
   packages/shared-types: {}
 
+  packages/validation: {}
+
 packages:
 
   '@angular-devkit/core@19.2.24':
