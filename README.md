@@ -54,6 +54,11 @@ pnpm build:worker
 pnpm start:worker
 ```
 
+## Tipos compartilhados
+
+Os tipos compartilhados entre os aplicativos ficam em `packages/shared-types` e são
+exportados pelo pacote `@cfo-inteligente/shared-types`.
+
 Comandos adicionais:
 
 ```sh
