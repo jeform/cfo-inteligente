@@ -1,0 +1,19 @@
+{
+  "name": "@cfo-inteligente/worker",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Background worker for CFO Inteligente",
+  "type": "module",
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "scripts": {
+    "dev": "node --watch src/main.ts",
+    "build": "tsc --project tsconfig.json",
+    "start": "node dist/main.js"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.7.3"
+  }
+}

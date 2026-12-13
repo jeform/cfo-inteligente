@@ -10,7 +10,10 @@
     "build:web": "pnpm --filter @cfo-inteligente/web build",
     "dev:api": "pnpm --filter @cfo-inteligente/api start:dev",
     "build:api": "pnpm --filter @cfo-inteligente/api build",
-    "test:api": "pnpm --filter @cfo-inteligente/api test"
+    "test:api": "pnpm --filter @cfo-inteligente/api test",
+    "dev:worker": "pnpm --filter @cfo-inteligente/worker dev",
+    "build:worker": "pnpm --filter @cfo-inteligente/worker build",
+    "start:worker": "pnpm --filter @cfo-inteligente/worker start"
   }
 }
 

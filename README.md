@@ -36,6 +36,24 @@ pnpm dev:web
 
 A interface inicia em `http://localhost:5173`.
 
+## Worker
+
+O processo de background fica em `apps/worker`. Ele é um esqueleto TypeScript ocioso;
+uma fonte de jobs ainda precisa ser configurada.
+
+Na raiz do monorepo:
+
+```sh
+pnpm dev:worker
+```
+
+Para compilar e executar:
+
+```sh
+pnpm build:worker
+pnpm start:worker
+```
+
 Comandos adicionais:
 
 ```sh
