@@ -64,6 +64,11 @@ exportados pelo pacote `@cfo-inteligente/shared-types`.
 O pacote `@cfo-inteligente/validation` fica em `packages/validation`. Ele está
 inicializado sem biblioteca ou schemas, aguardando a definição dos contratos.
 
+## Core financeiro
+
+O pacote `@cfo-inteligente/financial-core` fica em `packages/financial-core`.
+Ele está inicializado sem regras de negócio ou dependências financeiras.
+
 Comandos adicionais:
 
 ```sh

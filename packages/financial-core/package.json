@@ -1,0 +1,7 @@
+{
+  "name": "@cfo-inteligente/financial-core",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Core financial domain logic for CFO Inteligente",
+  "type": "module"
+}
