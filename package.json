@@ -6,6 +6,8 @@
     "node": ">=24 <25"
   },
   "scripts": {
+    "dev:web": "pnpm --filter @cfo-inteligente/web dev",
+    "build:web": "pnpm --filter @cfo-inteligente/web build",
     "dev:api": "pnpm --filter @cfo-inteligente/api start:dev",
     "build:api": "pnpm --filter @cfo-inteligente/api build",
     "test:api": "pnpm --filter @cfo-inteligente/api test"

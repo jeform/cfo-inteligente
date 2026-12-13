@@ -24,6 +24,18 @@ pnpm dev:api
 
 A API inicia em `http://localhost:3000`.
 
+## Web
+
+A aplicação web fica em `apps/web` e usa React, Vite e TypeScript.
+
+Na raiz do monorepo:
+
+```sh
+pnpm dev:web
+```
+
+A interface inicia em `http://localhost:5173`.
+
 Comandos adicionais:
 
 ```sh
