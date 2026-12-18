@@ -4,11 +4,43 @@
 
 - Node.js 24.x (versão indicada em `.nvmrc`)
 - pnpm 10.34.9 (fixado em `package.json`)
+- Docker com Docker Compose (para o PostgreSQL local)
 
 Ative o pnpm pelo Corepack, incluído no Node.js:
 
 ```sh
 corepack enable pnpm
+```
+
+## Banco de dados
+
+O PostgreSQL local roda via Docker Compose, definido em `docker-compose.yml`.
+
+Copie o arquivo de exemplo de variáveis de ambiente e ajuste se necessário:
+
+```sh
+cp .env.example .env
+```
+
+Suba o banco e aguarde o healthcheck ficar saudável:
+
+```sh
+docker compose up -d postgres
+docker compose ps
+```
+
+Para parar o banco sem apagar os dados:
+
+```sh
+docker compose down
+```
+
+Os dados persistem no volume `postgres-data`. Para apagar o volume e recomeçar do zero, use `docker compose down -v`.
+
+A `DATABASE_URL` padrão de desenvolvimento é:
+
+```text
+postgresql://cfo:cfo_dev_password@localhost:5432/cfo_inteligente?schema=public
 ```
 
 ## API
