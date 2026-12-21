@@ -1,0 +1,42 @@
+// Schema do MVP de janeiro/2027 (#25).
+// Modelo mínimo de lançamento (#23): tipo entrada/saída, valor, data,
+// categoria, classificação fixo/variável e descrição.
+// O saldo projetado do mês e o teto de gastos variáveis são calculados
+// a partir destes lançamentos (entradas - saídas; variáveis do mês).
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum EntryType {
+  INCOME
+  EXPENSE
+}
+
+enum EntryClassification {
+  FIXED
+  VARIABLE
+}
+
+model FinancialEntry {
+  id             String              @id @default(uuid()) @db.Uuid
+  type           EntryType
+  // Valor sempre positivo, em reais; o sinal vem do tipo (INCOME/EXPENSE).
+  amount         Decimal             @db.Decimal(12, 2)
+  date           DateTime            @db.Date
+  category       String
+  classification EntryClassification
+  description    String?
+  createdAt      DateTime            @default(now())
+  updatedAt      DateTime            @updatedAt
+
+  @@index([date])
+  @@index([type, date])
+  @@index([classification, date])
+  @@map("financial_entries")
+}

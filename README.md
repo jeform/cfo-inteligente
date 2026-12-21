@@ -43,6 +43,28 @@ A `DATABASE_URL` padrão de desenvolvimento é:
 postgresql://cfo:cfo_dev_password@localhost:5432/cfo_inteligente?schema=public
 ```
 
+## Prisma e migrations
+
+O schema fica em `apps/api/prisma/schema.prisma` e as migrations em
+`apps/api/prisma/migrations/`. O modelo inicial é `FinancialEntry`
+(tabela `financial_entries`): tipo entrada/saída, valor positivo, data,
+categoria, classificação fixo/variável e descrição opcional. Saldo do mês
+e teto de gastos variáveis são calculados a partir desses lançamentos.
+
+Com o PostgreSQL no ar (`docker compose up -d postgres`), na raiz:
+
+```sh
+pnpm install
+pnpm db:generate   # gera o Prisma Client
+pnpm db:migrate    # aplica/cria migrations em desenvolvimento
+pnpm db:studio     # inspeciona os dados no navegador (opcional)
+```
+
+Em ambiente já provisionado, use `pnpm db:deploy` para aplicar as
+migrations existentes sem criar novas. Os scripts leem o `.env` da raiz;
+a API valida `DATABASE_URL` e `PORT` na inicialização e falha com
+mensagem clara se algo estiver ausente ou inválido.
+
 ## API
 
 A API está em `apps/api` e usa NestJS.
