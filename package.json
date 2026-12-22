@@ -13,8 +13,18 @@
     "test:api": "pnpm --filter @cfo-inteligente/api test",
     "dev:worker": "pnpm --filter @cfo-inteligente/worker dev",
     "build:worker": "pnpm --filter @cfo-inteligente/worker build",
-    "start:worker": "pnpm --filter @cfo-inteligente/worker start"
+    "start:worker": "pnpm --filter @cfo-inteligente/worker start",
+    "db:generate": "pnpm --filter @cfo-inteligente/api prisma:generate",
+    "db:validate": "pnpm --filter @cfo-inteligente/api prisma:validate",
+    "db:migrate": "pnpm --filter @cfo-inteligente/api prisma:migrate",
+    "db:deploy": "pnpm --filter @cfo-inteligente/api prisma:deploy",
+    "db:studio": "pnpm --filter @cfo-inteligente/api prisma:studio"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "@prisma/client",
+      "@prisma/engines",
+      "prisma"
+    ]
   }
 }
-
-
